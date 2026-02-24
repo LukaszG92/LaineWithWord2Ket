@@ -1,0 +1,6 @@
+sentence-transformers
+pandas
+qiskit
+qiskit-aer
+scikit-learn
+numpy
